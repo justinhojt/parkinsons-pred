@@ -1,0 +1,19 @@
+DATASET DOWNLOAD
+Team-supplied Google Drive folder:
+https://drive.google.com/drive/folders/11zxKOSrmtCnpJw3upG-9v-9BSxhYVy5O
+
+Download the course walking-recordings archive from this folder and place it
+beside Finaldraft_IT1244_reviewed.ipynb as data.zip. Use the included
+subject_metadata.xls. The notebook extracts data.zip automatically if no walk
+files are found. Keep only one extracted copy of the recordings.
+
+The folder link was supplied by the team. Its contents and download permissions
+were not independently verified during this documentation update.
+
+Exact validation used 306 course-supplied walk files. Their names and SHA-256
+hashes are in dataset_manifest.csv; use it to check the downloaded files.
+
+ORIGINAL PUBLIC SOURCE (fallback, not verified identical to course archive)
+Dataset page: https://physionet.org/content/gaitpdb/1.0.0/
+ZIP: https://physionet.org/content/gaitpdb/get-zip/1.0.0/
+Verify fallback recordings against the manifest before claiming reproduction.
